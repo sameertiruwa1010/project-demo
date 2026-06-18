@@ -3,7 +3,7 @@
 A simple Typing Speed Test project built using:
 
 - HTML
-- CSS
+- CSSi  hello
 - JavaScript
 
 This project is used for Git & GitHub Practical Demonstration.
